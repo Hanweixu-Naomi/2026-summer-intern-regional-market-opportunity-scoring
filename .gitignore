@@ -1,0 +1,27 @@
+# ── 专有数据，绝不提交 ──
+config_local.py
+*.xlsx
+*.xls
+*.xlsm
+*.csv
+*.tsv
+
+# ── 输出产物 ──
+*.docx
+*.pptx
+*.pdf
+*.jpg
+*.png
+
+# ── 生成脚本含分析结论与内部信息，不公开 ──
+make_deck.js
+make_report.js
+
+# ── 常规 ──
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+node_modules/
+.DS_Store
